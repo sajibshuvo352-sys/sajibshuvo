@@ -1,0 +1,7 @@
+streamlit
+torch
+open_clip_torch
+pandas
+pillow
+matplotlib
+seaborn

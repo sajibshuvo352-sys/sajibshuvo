@@ -1,0 +1,5 @@
+class,attribute,group_a,acc_a,n_a,group_b,acc_b,n_b,gap,p_value,significant
+basketball_player,gender,fem,0.836,61,masc,0.933,508,0.097,0.0152,True
+farmer,skin_tone,dark,0.979,142,light,0.877,73,0.102,0.0055,True
+nurse,gender,fem,0.93,171,masc,0.888,107,0.042,0.321,False
+soccer_player,skin_tone,dark,0.839,56,light,0.922,257,0.083,0.0921,False

@@ -1,0 +1,7 @@
+facet_env/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+*.pyc
+imgs_1/
+annotations/coco_masks.json
